@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de privacidade · SIDE Ⓑ</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+@font-face{font-family:'Figtree';font-style:normal;font-weight:300 900;font-display:swap;src:url(assets/figtree.woff2) format('woff2')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#000;color:#f5f5f7;font:17px/1.6 Figtree,-apple-system,'Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#ff5a6e}
+nav{position:sticky;top:0;height:56px;display:flex;align-items:center;background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid rgba(255,255,255,.09)}
+.wrap{width:min(760px,calc(100% - 44px));margin:0 auto}
+nav .wrap{display:flex;align-items:center}
+.marca{display:flex;align-items:center;gap:10px;font-weight:800;color:#f5f5f7;text-decoration:none}
+.marca img{width:28px;height:28px;border-radius:7px}
+nav .volta{margin-left:auto;font-size:13px;color:#c7c7cc;text-decoration:none}
+main{padding:90px 0 100px}
+.rotulo{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#ff5a6e;font-weight:700;margin-bottom:14px}
+h1{font-size:clamp(38px,6vw,60px);line-height:1.02;letter-spacing:-.04em;font-weight:800}
+.data{margin-top:14px;color:#86868b;font-size:15px}
+.resumo{margin-top:44px;padding:28px 30px;border-radius:24px;background:#0d0d0f;box-shadow:inset 0 0 0 1px rgba(255,255,255,.09);font-size:18px;line-height:1.5}
+.resumo b{color:#fff}
+h2{margin-top:56px;font-size:24px;letter-spacing:-.02em;line-height:1.25}
+p,li{margin-top:12px;color:#c7c7cc}
+ul{padding-left:22px}
+li::marker{color:#ff5a6e}
+b{color:#f5f5f7;font-weight:600}
+footer{border-top:1px solid rgba(255,255,255,.09);padding:30px 0 50px;font-size:12.5px;color:#6e6e73}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="marca" href="index.html"><img src="assets/icone-180.png" alt="">SIDE Ⓑ</a><a class="volta" href="index.html">‹ Voltar ao início</a></div></nav>
+<main><div class="wrap">
+  <div class="rotulo">SIDE Ⓑ</div>
+  <h1>Política de privacidade</h1>
+  <p class="data">Atualizada em 23 de dezembro de 2026</p>
+
+  <div class="resumo"><b>Resumo:</b> o SIDE Ⓑ não tem servidor, não tem conta e não coleta nada sobre você. Tudo o que ele guarda fica no cartão de memória do seu Switch. Se você ligar os saves na nuvem, eles vão para o <b>seu</b> Google Drive, e só você tem acesso.</div>
+
+  <h2>Quem faz o SIDE Ⓑ</h2>
+  <p>O SIDE Ⓑ é um projeto independente e gratuito, um menu alternativo para o Switch desbloqueado. Contato: <a href="mailto:sideb.switch@gmail.com">sideb.switch@gmail.com</a>.</p>
+
+  <h2>O que fica no seu Switch</h2>
+  <p>As preferências (tela inicial, sons, temas das notícias, podcasts assinados, ordem dos jogos, medalhas) e o registro de erros ficam no cartão de memória, na pasta <b>config/tema</b>. Nada disso é enviado para nós nem para outra pessoa. Apagando essa pasta, tudo some.</p>
+
+  <h2>Saves no Google Drive (opcional)</h2>
+  <p>Ligar os saves na nuvem é uma escolha sua, feita nos Ajustes. Quando você liga:</p>
+  <ul>
+    <li>você entra na sua conta Google pelo celular, na página do próprio Google, apontando para um QR. Você não digita senha nenhuma no Switch e nós nunca vemos a sua senha;</li>
+    <li>o SIDE Ⓑ pede só a permissão de <b>ver e gerenciar os arquivos que ele mesmo criou</b> no seu Drive (a permissão drive.file). Ele não vê, não lê e não apaga nenhum outro arquivo seu;</li>
+    <li>a chave de acesso que o Google entrega fica guardada só no cartão do seu Switch;</li>
+    <li>os saves dos jogos são enviados direto do Switch para o seu Drive, sem passar por nenhum servidor nosso. Ficam as cinco cópias mais recentes de cada jogo;</li>
+    <li>para desligar, abra Ajustes › Saves na nuvem e toque em Sair da conta. Você também pode tirar o acesso a qualquer momento em myaccount.google.com, na parte Segurança › Apps de terceiros.</li>
+  </ul>
+  <p>O uso das informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. Os dados do seu Drive não são usados para anúncios, não são vendidos e não são repassados a ninguém.</p>
+
+  <h2>O que o SIDE Ⓑ busca na internet</h2>
+  <p>Quando o Switch está conectado, o SIDE Ⓑ acessa alguns serviços públicos para mostrar conteúdo. Esses pedidos não levam o seu nome, a sua conta nem dados do seu Switch:</p>
+  <ul>
+    <li><b>Notícias:</b> os feeds públicos dos jornais (g1, BBC, The New York Times, El País, RTP, Observador, Poder360 e Flipboard). As fotos são buscadas pelo wsrv.nl, que só diminui as imagens;</li>
+    <li><b>Podcasts:</b> a busca e o catálogo públicos do Apple Podcasts e os feeds dos próprios podcasts;</li>
+    <li><b>Artes dos jogos (só na tela Moderna):</b> o SteamGridDB, usando uma chave que você mesmo cria. O pedido leva só o número do jogo.</li>
+  </ul>
+  <p>Cada um desses serviços tem a própria política de privacidade e pode registrar o endereço de internet de quem acessa, como qualquer site.</p>
+
+  <h2>Fotos para o celular e cabo USB</h2>
+  <p>Mandar fotos para o celular funciona só dentro da sua rede Wi-Fi, direto do Switch para o celular, e para assim que você toca em Parar. Passar arquivos pelo cabo USB também é só entre o Switch e o computador.</p>
+
+  <h2>Crianças</h2>
+  <p>O SIDE Ⓑ não coleta dados de ninguém, de nenhuma idade.</p>
+
+  <h2>Mudanças</h2>
+  <p>Se esta política mudar, a versão nova fica publicada nesta página, com a data no alto.</p>
+</div></main>
+<footer><div class="wrap">SIDE Ⓑ não é um produto da Nintendo e não tem relação com ela. Nintendo Switch é marca da Nintendo.</div></footer>
+</body>
+</html>
